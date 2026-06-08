@@ -1,0 +1,116 @@
+/* Estilos globales de TechStore y reglas de impresión del ticket. */
+:root{
+  --primary:#2563eb;
+  --primary-dark:#1d4ed8;
+  --secondary:#0f172a;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --text:#111827;
+  --muted:#6b7280;
+  --border:#e5e7eb;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Inter,Segoe UI,Tahoma,sans-serif;
+}
+
+.page-title{
+  font-size:2rem;
+  font-weight:700;
+  margin-bottom:1rem;
+}
+
+.auth-card{
+  max-width:460px;
+  margin:8vh auto;
+  background:white;
+  padding:2rem;
+  border-radius:20px;
+  box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+
+.auth-card h2{
+  margin-bottom:1.5rem;
+  font-weight:700;
+}
+
+.tech-navbar{
+  background:#0f172a;
+  padding:14px 24px;
+  box-shadow:0 2px 12px rgba(0,0,0,.15);
+}
+
+.tech-brand{
+  color:white;
+  font-weight:700;
+  font-size:1.4rem;
+  text-decoration:none;
+}
+
+.tech-nav-link{
+  color:#cbd5e1;
+  text-decoration:none;
+  margin-right:18px;
+  transition:.2s;
+}
+
+.tech-nav-link:hover{
+  color:white;
+}
+
+.dashboard-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:20px;
+}
+
+.dashboard-card{
+  background:white;
+  border-radius:20px;
+  padding:24px;
+  text-decoration:none;
+  color:#111827;
+  box-shadow:0 12px 25px rgba(0,0,0,.07);
+  transition:.25s;
+}
+
+.dashboard-card:hover{
+  transform:translateY(-4px);
+}
+
+.dashboard-card h3{
+  margin:0 0 10px;
+}
+
+.table{
+  background:white;
+  border-radius:18px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,.06);
+}
+
+.table th{
+  background:#eef4ff;
+}
+
+.btn-primary{
+  border-radius:12px;
+}
+
+.form-control{
+  border-radius:12px;
+}
+
+.detail-card {
+  background: white;
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.06);
+}
